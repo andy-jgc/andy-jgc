@@ -1,16 +1,21 @@
-## Hi there 👋
 
-<!--
-**andy-jgc/andy-jgc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#Hello, Mi nombre es Andy Gómez
 
-Here are some ideas to get you started:
+Actualmente estudiante de último año en la carrera de Ingenieria en Sistemas en la Universidad Nacional Autónoma de Honduras.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+He trabajado pequeños proyectos con PHP, java, c#, C++
+
+y otros haciendo uso de tecnologias react, fastapi
+
+#Github Stats
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=andy-jgc&theme=sakura-x)](https://git.io/streak-stats)
+
+[![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=andy-jgc)](https://github.com/andy-jgc)
+
+#Technologies & Tools
+- Lenguajes: Java, C++, C#, Python, JavaScript.
+- Backend: .NET, FastAPI.
+- Frontend: React, Vite.
+- Bases de datos: Oracle, SQL Server, Supabase.
+- Herramientas: Git, GitHub, Cisco Packet Tracer.
